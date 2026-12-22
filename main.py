@@ -1,6 +1,6 @@
 import os
 
-LINE = "Below Expectations: waters in pre-holiday crisis sprints, gave my sunny sill to a router, calls my yellow leaves 'quiet quitting.' Recommend a PIP and weekly check-ins he will also miss."
+LINE = "2/5 Below Expectations: waters in pre-holiday guilt sprints, gave my sunny sill to a router, calls yellow leaves 'quiet quitting.' Core strength: buying my replacement. PIP recommended."
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
